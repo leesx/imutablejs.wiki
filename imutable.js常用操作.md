@@ -2,8 +2,6 @@
 
 ### [参考文档](https://www.w3ctech.com/topic/1595)
 
-![imutable](http://http://img.alicdn.com/tps/i2/TB1zzi_KXXXXXctXFXXbrb8OVXX-613-575.gif)
-
 ![imutable](http://img.alicdn.com/tps/i3/TB1VinpKXXXXXXAXpXXZ_OdNFXX-715-324.png)
 
 ###### Immutable.fromJS()格式化过的js数据，里面数据是对象的可以使用对应的Map中的方法，里面数据是数组的可以使用对应的List方法
