@@ -1,5 +1,7 @@
 ## [imutable.js常用操作](http://note.youdao.com/noteshare?id=696c9ae671c7e51f10979778186a71f7)
 
+### [参考文档](https://www.w3ctech.com/topic/1595)
+
 ![imutable](http://http://img.alicdn.com/tps/i2/TB1zzi_KXXXXXctXFXXbrb8OVXX-613-575.gif)
 
 ![imutable](http://img.alicdn.com/tps/i3/TB1VinpKXXXXXXAXpXXZ_OdNFXX-715-324.png)
