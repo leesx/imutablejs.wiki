@@ -50,3 +50,12 @@ data1.mergeDeep(['a','b','c'],22).toJS()
 mergeIn和updateIn的区别 mergeIn不需要写回调函数，第二个参数是要修改的值;updateIn需要些回调函数，在回调函数里面修改参数
 d.updateIn(['a','b'],abc=>abc.merge({c:666})).toJS()
 ```
+#### 根据一组索引删除掉数组中对应的数据
+
+```
+//eg.原生js
+var arr = ['aaa','bbb','ccc','ddd'];
+var indexArr = [0,3,2];
+arr.filter((item2,index)=> indexArr.indexOf(index) !==-1) // ['bbb']
+
+```
