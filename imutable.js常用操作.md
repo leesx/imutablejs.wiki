@@ -58,4 +58,11 @@ var arr = ['aaa','bbb','ccc','ddd'];
 var indexArr = [0,3,2];
 arr.filter((item2,index)=> indexArr.indexOf(index) !==-1) // ['bbb']
 
+
+//eg. ImutableJS对应的方法
+
+var data = Immutable.fromJS({a:[{a:11},{a:22},{a:33},{a:44}]})
+var indexArr = [1,3];
+data.updateIn('a',list=>list.filter((v,index)=> indexArr.indexOf(index) === -1)).toJS() // {a:[{a:11},{a:33}]}
+
 ```
